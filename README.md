@@ -13,7 +13,7 @@
 
 - 🎓 **M2 Intelligent Systems & Computer Vision** at Université Sorbonne Paris Nord
 - 🔬 Research intern at **Laboratoire L2TI**: generative AI and structured data pipelines
-- 💼 Previously at **Toyota** (Algiers HQ): database-driven software development
+- 💼 Data Scientist intern at **Toyota SPA** (Direction Générale, Algiers, 2023): spare-parts demand forecasting with ARIMA, Random Forest and XGBoost, plus an ASP.NET Core dashboard for stock management
 - 🎯 **Looking for a 4–6 month internship in Paris** in Computer Vision, GenAI or Data Science
 - 🌍 French · English
 
@@ -23,7 +23,7 @@
 |---|---|
 | **Computer Vision** | Medical image segmentation & denoising, unsupervised anomaly detection, object detection, vision-language models |
 | **GenAI & Agents** | RAG pipelines with evaluation, LLM agents, automation workflows (n8n), structured LLM outputs |
-| **Data Science** | Time-series anomaly detection, scoring models, data pipelines and dashboards |
+| **Data Science** | Demand forecasting, time-series anomaly detection, scoring models, data pipelines and dashboards |
 
 ### Tech stack
 
