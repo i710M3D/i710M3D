@@ -13,7 +13,7 @@
 
 - 🎓 **M2 Intelligent Systems & Computer Vision** at Université Sorbonne Paris Nord
 - 🔬 Research intern at **Laboratoire L2TI**: generative AI and structured data pipelines
-- 💼 Data Scientist intern at **Toyota SPA** (Direction Générale, Algiers, 2023): spare-parts demand forecasting with ARIMA, Random Forest and XGBoost, plus an ASP.NET Core dashboard for stock management
+- 💼 Data Scientist intern at **Toyota SPA** (Algiers, 2023): spare-parts demand forecasting
 - 🎯 **Looking for a 4–6 month internship in Paris** in Computer Vision, GenAI or Data Science
 - 🌍 French · English
 
