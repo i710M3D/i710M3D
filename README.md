@@ -1,5 +1,5 @@
 <h1 align="center">Nazim Badache</h1>
-<h3 align="center">AI Engineer in training · Computer Vision · GenAI & Agents · Data Science</h3>
+<h3 align="center">AI & Machine Learning Engineer</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nazim-badache-a86216228"><img src="https://img.shields.io/badge/LinkedIn-Nazim%20Badache-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -24,17 +24,6 @@
 | **Computer Vision** | Medical image segmentation & denoising, unsupervised anomaly detection, object detection, vision-language models |
 | **GenAI & Agents** | RAG pipelines with evaluation, LLM agents, automation workflows (n8n), structured LLM outputs |
 | **Data Science** | Time-series anomaly detection, scoring models, data pipelines and dashboards |
-
-### Featured projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [**AI Support Ticket Assistant**](https://github.com/i710M3D/n8n-ai-support-ticket-assistant) | n8n workflow that classifies, prioritises and drafts replies to support tickets, with structured LLM output and safety rules that escalate risky cases to a human | n8n · OpenAI · Webhooks |
-| [**AI Screening Assistant (RAG)**](https://github.com/i710M3D/AI-Assistant-for-Investment) | Streamlit app for screening agri-tech companies: RAG chat over reports, 0–100 multi-criteria scoring, monitoring alerts, auto-generated company notes | Python · FAISS · Sentence-Transformers · OpenAI · Streamlit |
-| [**Brain Tumor Segmentation**](https://github.com/i710M3D/Brain-Tumor-Segmentation) | U-Net built from scratch for tumor segmentation on brain MRI. **Dice 0.81** on validation | PyTorch · Lightning |
-| [**MRI Image Denoiser**](https://github.com/i710M3D/MRI-Image-Denoiser) | Deep denoising of MRI scans. **PSNR 26.7 → 32.4 dB, SSIM 0.926 → 0.971** | PyTorch |
-| [**Brain Tumor Detection (VAE)**](https://github.com/i710M3D/Brain-Tumor-Detection-VAE) | Variational autoencoder for brain MRI tumor detection | PyTorch · Lightning |
-| [**Time-Series Anomaly Detection**](https://github.com/i710M3D/Real-time-Anomaly-Dectection) | Transformer autoencoder that flags anomalies in multivariate cloud-infrastructure metrics from reconstruction error | PyTorch · Lightning · scikit-learn |
 
 ### Tech stack
 
