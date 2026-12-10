@@ -17,12 +17,22 @@
 - 🎯 **Looking for a 4–6 month internship in Paris** in Computer Vision, GenAI or Data Science
 - 🌍 French · English
 
+### Featured projects
+
+| Project | What it does | Key result |
+|---|---|---|
+| [**football-object-tracking**](https://github.com/i710M3D/football-object-tracking) | Players, referees and ball detection (YOLO11), ByteTrack tracking, team split by shirt colour, Streamlit dashboard | Player mAP@50 0.975, ball mAP@50 0.876 on held-out test |
+| [**football-event-detection**](https://github.com/i710M3D/football-event-detection) | Passes, shots and clearances detected from SkillCorner tracking data: hand-made rules vs a temporal CNN | TCN F1 0.59 vs 0.43 for rules on 3 unseen matches |
+| [**basketball-shot-quality**](https://github.com/i710M3D/basketball-shot-quality) | Make probability of each shot on SkillCorner basketball data, with a leakage audit, nested CV, SHAP and a dashboard | Defensive context lowers log loss by 0.018 (95% CI 0.008 to 0.028) |
+| [**industrial-defect-autolabel**](https://github.com/i710M3D/industrial-defect-autolabel) | Training-free defect labelling: PatchCore finds the defect, SAM2 draws the mask, output in COCO format | Mask IoU 0.70 with SAM2 vs 0.57 from the heatmap (MVTec AD bottle) |
+| [**brain-mri-pipeline**](https://github.com/i710M3D/brain-mri-pipeline) | Brain MRI inference pipeline: U-Net denoiser, VAE anomaly screening, U-Net tumor segmentation | Three models, each trained on its own dataset, chained in one API |
+
 ### What I work on
 
 | Area | What I build |
 |---|---|
-| **Computer Vision** | Medical image segmentation & denoising, unsupervised anomaly detection, object detection, vision-language models |
-| **GenAI & Agents** | RAG pipelines with evaluation, LLM agents, automation workflows (n8n), structured LLM outputs |
+| **Computer Vision** | Medical image segmentation & denoising, unsupervised anomaly detection, object detection & tracking |
+| **GenAI & Agents** | RAG pipelines, LLM agents, automation workflows (n8n), structured LLM outputs |
 | **Data Science** | Demand forecasting, time-series anomaly detection, scoring models, data pipelines and dashboards |
 
 ### Tech stack
